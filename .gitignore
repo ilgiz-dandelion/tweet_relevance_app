@@ -1,0 +1,37 @@
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+ENV/
+
+.ipynb_checkpoints/
+*.ipynb
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+*.log
+.cache/
+
+# *.pkl
+# *.joblib
+
+.streamlit/
+
+
+*.tar
+
+.env
+.env.*
+
+
+*.csv
+*.tsv
+
+.vscode/
+.idea/
