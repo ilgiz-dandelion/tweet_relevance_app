@@ -53,8 +53,6 @@ The trained model and preprocessing steps were packaged into a **Streamlit web a
 ---
 
 ##  How to Run (Docker)
-
-### 1. Build the Docker image
 ```bash
 docker build -t tweet-relevance-app .
 docker run -p 8501:8501 tweet-relevance-app
